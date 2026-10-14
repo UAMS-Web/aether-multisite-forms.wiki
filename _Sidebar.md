@@ -1,11 +1,11 @@
 **[Home](Home)**
 
-*   [Getting started](README#getting-started)
-*   [Guides for site builders](README#guides-for-site-builders)
-*   [Guides for administrators](README#guides-for-administrators)
-*   [Guides for developers](README#guides-for-developers)
-*   [Troubleshooting](README#troubleshooting)
-*   [Project](README#project)
+*   [Getting started](Home#getting-started)
+*   [Guides for site builders](Home#guides-for-site-builders)
+*   [Guides for administrators](Home#guides-for-administrators)
+*   [Guides for developers](Home#guides-for-developers)
+*   [Troubleshooting](Home#troubleshooting)
+*   [Project](Home#project)
 
 **Reference**
 
