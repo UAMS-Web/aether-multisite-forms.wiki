@@ -8,11 +8,19 @@
 *   [Giving each site its own title, email and store](Giving-each-site-its-own-title-email-and-store)
 *   [Checking a form's site in a template](Checking-a-forms-site-in-a-template)
 
-**Still being written**
+**Guides for administrators**
 
-*   [Guides for administrators](Home#guides-for-administrators)
-*   [Guides for developers](Home#guides-for-developers)
-*   [Troubleshooting](Home#troubleshooting)
+*   [Giving editors access by site](Giving-editors-access-by-site)
+*   [Attributing submissions from before the add-on](Attributing-submissions-from-before-the-add-on)
+
+**Guides for developers**
+
+*   [Listing forms by site through the API](Listing-forms-by-site-through-the-API)
+*   [Reading a form as a site sees it](Reading-a-form-as-a-site-sees-it)
+
+**Troubleshooting**
+
+*   [Troubleshooting](Troubleshooting)
 
 **Reference**
 
@@ -27,5 +35,6 @@
 
 **Project**
 
+*   [Project](Project)
 *   [Report a problem](https://github.com/UAMS-Web/statamic-multisite-forms/issues)
 *   [Releases](https://github.com/UAMS-Web/statamic-multisite-forms/releases)
