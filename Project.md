@@ -6,11 +6,13 @@ Where to report a problem, how releases work, and where the development notes li
 
 Open an issue in the [issue tracker](https://github.com/UAMS-Web/statamic-multisite-forms/issues/new/choose), choosing **Bug** for something that behaves incorrectly. Say which release you run, your Statamic version, and what you saw: a log line or error message quoted exactly, or the page and site where it happened. [Troubleshooting](Troubleshooting) may already name the cause.
 
+Support is community support through the issue tracker; there is no paid support.
+
 ## Releases
 
 Releases are listed on the [releases page](https://github.com/UAMS-Web/statamic-multisite-forms/releases), each with notes grouped into what is new, fixed, security and maintenance, and any breaking change called out first.
 
-*   The add-on is in early development: every release is a 0.x pre-release, and the package is not on Packagist yet. See [Installation (README)](https://github.com/UAMS-Web/statamic-multisite-forms#installation).
+*   The add-on is in early development: every release is a 0.x pre-release, published on [Packagist](https://packagist.org/packages/uams-web/statamic-multisite-forms). See [Installation (README)](https://github.com/UAMS-Web/statamic-multisite-forms#installation).
 *   A release is cut each business day at 10:00 US Central time when `main` has unreleased work, so each one carries at most a day's changes.
 *   A minor version (`0.5.0`) carries new features, and can carry a breaking change, which its notes describe with the action to take; a patch version (`0.4.2`) carries refinements only.
 *   These wiki pages are republished with each release.
