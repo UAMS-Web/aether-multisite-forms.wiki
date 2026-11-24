@@ -27,6 +27,7 @@
 *   [Configuration](Configuration)
 *   [Per-site title, email and store](Per-site-title-email-and-store)
 *   [Control Panel access](Control-Panel-access)
+*   [Submit site](Submit-site)
 *   [Attribute command](Attribute-command)
 *   [API site filter](API-site-filter)
 *   [Form assigned tag](Form-assigned-tag)
